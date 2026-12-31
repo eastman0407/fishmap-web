@@ -76,7 +76,6 @@
  ],
  "nav": [
   "biteFab",
-  "favBtn",
   "layersBtn",
   "locBtn-꺼짐",
   "locBtn-따라가기",
@@ -86,5 +85,35 @@
   "planBtn",
   "zoomInBtn",
   "zoomOutBtn"
+ ],
+ "rig": [
+  "arm",
+  "armhook",
+  "assist",
+  "bead",
+  "bed",
+  "branch",
+  "crown",
+  "egi",
+  "float",
+  "head",
+  "hook",
+  "jig",
+  "jighead",
+  "knot",
+  "minnow",
+  "pin",
+  "rubber",
+  "sea",
+  "shot",
+  "shrimp",
+  "sideegi",
+  "sinker",
+  "skirt",
+  "slider",
+  "sub",
+  "swivel",
+  "tail",
+  "worm"
  ]
 }
